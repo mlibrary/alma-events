@@ -1,7 +1,7 @@
 ################################################################################
 # DEVELOPMENT
 ################################################################################
-FROM ruby:4.0-slim-trixie@sha256:5178b4bee091679699b8957820ef09fb0a823dc5f069d4c8a7a7bcf34a3ad299 AS development
+FROM ruby:4.0-slim-trixie@sha256:a8dbaa17068941812c9eeee3cfccf8ee4e46ca862eb70edf12659bc261b49f57 AS development
 
 ARG UID=1000
 ARG GID=1000
